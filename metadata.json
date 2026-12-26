@@ -1,0 +1,6 @@
+{
+  "name": "LILITH",
+  "description": "OLED neon frosted-glass AI workspace with floating status orb, local GGUF scanner, encrypted API key vault, full-duplex voice, IDE, sandbox shell, ad-blocking browser, binary/ASM/math labs, black-box snapshots, and bot swarm studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

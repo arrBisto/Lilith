@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LILITH</string>
+    <string name="orb_channel_name">LILITH Status Orb</string>
+    <string name="orb_channel_desc">Persistent floating overlay orb notification</string>
+    <string name="a11y_service_description">Executes user-initiated automation flows and reads active UI tree nodes when explicitly enabled for LILITH Bot Studio.</string>
+</resources>
