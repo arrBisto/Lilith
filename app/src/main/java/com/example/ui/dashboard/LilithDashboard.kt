@@ -426,13 +426,13 @@ private fun LilithTileCard(
         onClick = if (reorderMode) null else onClick,
         modifier = Modifier
             .fillMaxWidth()
-            .aspectRatio(0.96f)
+            .aspectRatio(0.90f)
             .testTag("tile_${tile.id}")
     ) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(8.dp),
+                .padding(6.dp),
             verticalArrangement = Arrangement.SpaceBetween
         ) {
             Row(
@@ -444,18 +444,24 @@ private fun LilithTileCard(
             Column(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(4.dp)
+                verticalArrangement = Arrangement.spacedBy(6.dp)
             ) {
                 Icon(
                     imageVector = tileIconForName(tile.iconName),
                     contentDescription = tile.title,
                     tint = accent,
-                    modifier = Modifier.size(28.dp)
+                    modifier = Modifier.size(40.dp)
                 )
                 Text(
                     text = tile.title,
-                    style = MaterialTheme.typography.titleSmall.copy(fontSize = 10.sp, letterSpacing = 0.6.sp),
+                    style = MaterialTheme.typography.titleSmall.copy(
+                        fontSize = 13.sp,
+                        lineHeight = 15.sp,
+                        fontWeight = FontWeight.Bold,
+                        letterSpacing = 0.4.sp
+                    ),
                     color = TextPrimary,
+                    textAlign = androidx.compose.ui.text.style.TextAlign.Center,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
